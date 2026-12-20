@@ -1,0 +1,4 @@
+dataset_id,cell_state,n_donors,n_egenes_tested,n_panel_tested,n_panel_bh_lt010,n_nom_p_lt_005,n_bh_fdr_lt_005_all,approx_80pct_power_r2_wald_alpha_005,approx_80pct_power_r2_wald_alpha_5e5,approx_80pct_power_r2_lrt_alpha_5e5
+QTD000806,IBDVerse_CPM_fibro,131,10251,139,0,626,19,0.057,0.155,0.167
+QTD000814,IBDVerse_ADAMDEC1_fibro,90,11433,148,0,575,7,0.08,0.21,0.234
+QTD000816,IBDVerse_ADGRL3_fibro,50,10198,136,0,482,0,0.136,0.324,0.381

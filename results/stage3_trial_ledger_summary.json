@@ -1,0 +1,32 @@
+{
+  "total_trials": 421,
+  "stricturing_primary_phenotype_n": 11,
+  "stricturing_primary_pct": 2.61,
+  "stricturing_primary_actual_enrollment": 146,
+  "stricturing_primary_estimated_enrollment": 910,
+  "stricturing_primary_status_counts": {
+    "TERMINATED": 3,
+    "RECRUITING": 3,
+    "COMPLETED": 2,
+    "NOT_YET_RECRUITING": 2,
+    "UNKNOWN": 1
+  },
+  "stricturing_lesion_tag_n": 11,
+  "tag_vs_primary_diff_ids": [],
+  "tag_vs_primary_diff_detail": [],
+  "all_421_excludes_stricturing_any_n": 198,
+  "all_421_excludes_stricturing_broad_n": 171,
+  "all_421_stricture_exclusion_scope": {
+    "NONE": 223,
+    "BROAD_LUMINAL": 171,
+    "LOCAL_ANORECTAL_ONLY": 17,
+    "IMPASSABLE_ONLY": 7,
+    "IMPASSABLE_OR_INACCESSIBLE_ONLY": 3
+  },
+  "strict_adult_luminal_n": 153,
+  "strict_adult_luminal_excludes_stricturing_any_n": 99,
+  "strict_adult_luminal_excludes_stricturing_broad_n": 97,
+  "modern_2015_2026_strict_luminal_n": 82,
+  "modern_2015_2026_excludes_stricturing_any_n": 57,
+  "modern_2015_2026_excludes_stricturing_broad_n": 55
+}

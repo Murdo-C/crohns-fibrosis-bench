@@ -1,0 +1,23 @@
+family,spec_id,description,n_evaluated,n_pass_4gate,genes_4gate,n_pass_6gate,genes_6gate
+A_ulcer_control,uc_unstrat_biopsy,"Unstratified UC Nancy4 vs 0, biopsy-weighted (8 vs 275)",294,0,,0,
+A_ulcer_control,uc_unstrat_donor,"Unstratified UC Nancy4 vs 0, donor-weighted (8 vs 158)",294,2,GLIS3;TUBB3,0,
+A_ulcer_control,uc_colon_biopsy,"Colon+Rectum UC Nancy4 vs 0, biopsy-weighted (8 vs 173)",294,1,GLIS3,0,
+A_ulcer_control,uc_colon_donor,"Colon+Rectum UC Nancy4 vs 0, donor-weighted (8 vs 131)",294,2,GLIS3;TAGLN,1,TAGLN
+A_ulcer_control,uc_colon_donor_disjoint,"Colon+Rectum UC Nancy4 vs 0, donor-disjoint (8 vs 129)",294,2,GLIS3;TAGLN,1,TAGLN
+A_ulcer_control,uc_recsig_biopsy,"Rectum+Sigmoid UC Nancy4 vs 0, biopsy-weighted (8 vs 98)",294,2,GLIS3;TAGLN,1,TAGLN
+A_ulcer_control,uc_recsig_donor,"Rectum+Sigmoid UC Nancy4 vs 0, donor-weighted (8 vs 92)",294,2,GLIS3;TAGLN,1,TAGLN
+A_ulcer_control,uc_recsig_donor_disjoint,"Rectum+Sigmoid UC Nancy4 vs 0, donor-disjoint (8 vs 90)",294,2,GLIS3;TAGLN,1,TAGLN
+A_ulcer_control,uc_region_stratified,"Exact Region-Stratified UC, donor-weighted (6/8 Rectum + 2/8 Sigmoid; 8 vs 92)",294,2,GLIS3;TAGLN,1,TAGLN
+A_ulcer_control,uc_rectum_only,Rectum-only UC Nancy4 vs 0 (6 vs 80 donors),294,3,GLIS3;POSTN;TAGLN,1,TAGLN
+A_ulcer_control,cd_colon_donor,"Colon+Rectum CD Nancy4 vs 0, donor-weighted (14 vs 295)",294,4,GLIS3;POSTN;TAGLN;TUBB3,1,TAGLN
+A_ulcer_control,cd_ileum_donor,"Ileum-matched CD Nancy4 vs 0, donor-weighted (6 vs 160)",294,5,GLIS3;POSTN;GPR68;TAGLN;TUBB3,1,TAGLN
+B_perturbation_from_colon_donor,ox_broad_fibro,Oxford broad_fibro instead of strict_fibro,294,1,GLIS3,0,
+B_perturbation_from_colon_donor,ox_strict_margin2,Oxford ultra-strict HTO margin >= 2.0,294,1,GLIS3,0,
+B_perturbation_from_colon_donor,ox_stric_gt_fist,Require Oxford Stricturing > Fistulating (anti-fistula),294,0,,0,
+B_perturbation_from_colon_donor,e12_adj_smc_gt05,E-MTAB-12788 adj_smc > 0.5 (smooth-muscle control),294,2,GLIS3;TAGLN,0,
+B_perturbation_from_colon_donor,e12_adj_mac_gt05,E-MTAB-12788 adj_mac > 0.5 (macrophage control),294,2,GLIS3;TAGLN,1,TAGLN
+B_perturbation_from_colon_donor,e12_adj_epi_gt05,E-MTAB-12788 adj_epi > 0.5 (epithelial-loss control),294,2,GLIS3;TAGLN,1,TAGLN
+B_perturbation_from_colon_donor,rlh_broad_fibro,E-MTAB-11792 broad_fibro == 3/3,294,2,GLIS3;TAGLN,1,TAGLN
+B_perturbation_from_colon_donor,rlh_all_digest,E-MTAB-11792 whole-digest == 3/3,294,2,GLIS3;TAGLN,0,
+B_perturbation_from_colon_donor,kong_drop_cxcl1,Kong drop CXCL1-hi >= 4/5 instead of bal6 >= 5/6,294,3,GLIS3;ACTA2;TAGLN,1,TAGLN
+B_perturbation_from_colon_donor,add_fist_and_smc,Require BOTH Oxford Strict > Fist AND E12 adj_smc > 0.5,294,0,,0,

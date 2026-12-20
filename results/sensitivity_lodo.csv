@@ -1,0 +1,55 @@
+cohort,dropped_donor,rule,n_pass_4gate,genes_4gate,n_pass_6gate,genes_6gate,TAGLN_val,GLIS3_val,POSTN_val,TUBB3_val
+MSCCR_UC_Colon_Nancy4,MSCCR_reGRID_1079(Rectum),colon_donor_lt05_no_leak,2,GLIS3;TUBB3,0,,0.6905,0.0027,0.6009,0.4247
+MSCCR_UC_Colon_Nancy4_Disjoint,MSCCR_reGRID_1079(Rectum),colon_disjoint_lt05,2,GLIS3;TUBB3,0,,0.7112,-0.003,0.6061,0.4265
+MSCCR_UC_Colon_Nancy4,MSCCR_reGRID_207(Sigmoid),colon_donor_lt05_no_leak,2,GLIS3;TAGLN,1,TAGLN,0.3517,0.3751,0.5082,0.5981
+MSCCR_UC_Colon_Nancy4_Disjoint,MSCCR_reGRID_207(Sigmoid),colon_disjoint_lt05,2,GLIS3;TAGLN,1,TAGLN,0.3583,0.3728,0.5104,0.5993
+MSCCR_UC_Colon_Nancy4,MSCCR_reGRID_374(Sigmoid),colon_donor_lt05_no_leak,2,GLIS3;TAGLN,1,TAGLN,0.4276,0.34,0.5243,0.5783
+MSCCR_UC_Colon_Nancy4_Disjoint,MSCCR_reGRID_374(Sigmoid),colon_disjoint_lt05,2,GLIS3;TAGLN,1,TAGLN,0.4483,0.3342,0.5295,0.5801
+MSCCR_UC_Colon_Nancy4,MSCCR_reGRID_414(Rectum),colon_donor_lt05_no_leak,3,GLIS3;POSTN;TAGLN,1,TAGLN,0.2214,0.405,0.4533,0.568
+MSCCR_UC_Colon_Nancy4_Disjoint,MSCCR_reGRID_414(Rectum),colon_disjoint_lt05,3,GLIS3;POSTN;TAGLN,1,TAGLN,0.242,0.3993,0.4585,0.5698
+MSCCR_UC_Colon_Nancy4,MSCCR_reGRID_637(Rectum),colon_donor_lt05_no_leak,2,GLIS3;TAGLN,1,TAGLN,0.4206,0.476,0.8115,0.5729
+MSCCR_UC_Colon_Nancy4_Disjoint,MSCCR_reGRID_637(Rectum),colon_disjoint_lt05,2,GLIS3;TAGLN,1,TAGLN,0.4413,0.4703,0.8167,0.5747
+MSCCR_UC_Colon_Nancy4,MSCCR_reGRID_711(Rectum),colon_donor_lt05_no_leak,2,GLIS3;TUBB3,0,,0.5302,0.3634,0.8408,0.4083
+MSCCR_UC_Colon_Nancy4_Disjoint,MSCCR_reGRID_711(Rectum),colon_disjoint_lt05,2,GLIS3;TUBB3,0,,0.5444,0.3599,0.8439,0.4089
+MSCCR_UC_Colon_Nancy4,MSCCR_reGRID_828(Rectum),colon_donor_lt05_no_leak,1,GLIS3,0,,0.7101,0.4777,0.893,0.6174
+MSCCR_UC_Colon_Nancy4_Disjoint,MSCCR_reGRID_828(Rectum),colon_disjoint_lt05,1,GLIS3,0,,0.7308,0.472,0.8982,0.6193
+MSCCR_UC_Colon_Nancy4,MSCCR_reGRID_850(Rectum),colon_donor_lt05_no_leak,3,GLIS3;TAGLN;TUBB3,1,TAGLN,0.3808,0.1551,0.7475,0.4651
+MSCCR_UC_Colon_Nancy4_Disjoint,MSCCR_reGRID_850(Rectum),colon_disjoint_lt05,3,GLIS3;TAGLN;TUBB3,1,TAGLN,0.4015,0.1494,0.7527,0.4669
+MSCCR_UC_Rectum_Nancy4,MSCCR_reGRID_1079(Rectum),rectum_lt05_no_leak,3,GLIS3;POSTN;TAGLN,1,TAGLN,0.1565,-0.0395,0.1185,0.5524
+MSCCR_UC_Rectum_Nancy4,MSCCR_reGRID_414(Rectum),rectum_lt05_no_leak,2,POSTN;TAGLN,1,TAGLN,-0.5003,0.5237,-0.0882,0.753
+MSCCR_UC_Rectum_Nancy4,MSCCR_reGRID_637(Rectum),rectum_lt05_no_leak,2,POSTN;TAGLN,1,TAGLN,-0.2214,0.6231,0.4133,0.76
+MSCCR_UC_Rectum_Nancy4,MSCCR_reGRID_711(Rectum),rectum_lt05_no_leak,3,GLIS3;POSTN;TAGLN,1,TAGLN,-0.0714,0.4648,0.4546,0.5299
+MSCCR_UC_Rectum_Nancy4,MSCCR_reGRID_828(Rectum),rectum_lt05_no_leak,1,TAGLN,1,TAGLN,0.1839,0.6255,0.5274,0.8223
+MSCCR_UC_Rectum_Nancy4,MSCCR_reGRID_850(Rectum),rectum_lt05_no_leak,3,GLIS3;POSTN;TAGLN,1,TAGLN,-0.2771,0.1738,0.3237,0.609
+Kong_bal6,100397_small intestine,kong_ge4of5,3,GLIS3;ACTA2;TAGLN,1,TAGLN,5.0,5.0,5.0,4.0
+Kong_bal6,100397_small intestine,kong_5of5,2,GLIS3;TAGLN,1,TAGLN,5.0,5.0,5.0,4.0
+Kong_bal6,100629_small intestine,kong_ge4of5,3,GLIS3;TAGLN;HMOX1,1,TAGLN,4.0,5.0,5.0,5.0
+Kong_bal6,100629_small intestine,kong_5of5,1,GLIS3,0,,4.0,5.0,5.0,5.0
+Kong_bal6,110645_colon,kong_ge4of5,2,GLIS3;TAGLN,1,TAGLN,4.0,5.0,5.0,4.0
+Kong_bal6,110645_colon,kong_5of5,1,GLIS3,0,,4.0,5.0,5.0,4.0
+Kong_bal6,110748_small intestine,kong_ge4of5,2,GLIS3;TAGLN,1,TAGLN,4.0,5.0,5.0,4.0
+Kong_bal6,110748_small intestine,kong_5of5,1,GLIS3,0,,4.0,5.0,5.0,4.0
+Kong_bal6,143371_small intestine,kong_ge4of5,3,GLIS3;ACTA2;TAGLN,1,TAGLN,4.0,5.0,5.0,4.0
+Kong_bal6,143371_small intestine,kong_5of5,1,GLIS3,0,,4.0,5.0,5.0,4.0
+Kong_bal6,144119_small intestine,kong_ge4of5,3,GLIS3;TAGLN;HMOX1,1,TAGLN,4.0,5.0,5.0,4.0
+Kong_bal6,144119_small intestine,kong_5of5,1,GLIS3,0,,4.0,5.0,5.0,4.0
+E-MTAB-11792_strict,19RLH037,rlh_2of2,2,GLIS3;TAGLN,1,TAGLN,2.0,2.0,0.0,0.0
+E-MTAB-11792_strict,20RLH009,rlh_2of2,2,GLIS3;TAGLN,1,TAGLN,2.0,1.0,1.0,1.0
+E-MTAB-11792_strict,21RLH-4521,rlh_2of2,2,GLIS3;TAGLN,1,TAGLN,2.0,1.0,1.0,1.0
+E-MTAB-12788_paired,P1,e12_ge6of7_and_refit_adj_gt05,2,GLIS3;TAGLN,1,TAGLN,1.066,-0.1405,2.22,0.7237
+E-MTAB-12788_paired,P2,e12_ge6of7_and_refit_adj_gt05,2,GLIS3;TAGLN,1,TAGLN,1.3046,-0.214,2.0953,0.7465
+E-MTAB-12788_paired,P3,e12_ge6of7_and_refit_adj_gt05,2,GLIS3;TAGLN,1,TAGLN,1.583,-0.0637,3.3486,0.7147
+E-MTAB-12788_paired,P4,e12_ge6of7_and_refit_adj_gt05,2,GLIS3;TAGLN,1,TAGLN,1.0791,0.111,1.724,0.787
+E-MTAB-12788_paired,P5,e12_ge6of7_and_refit_adj_gt05,2,GLIS3;TAGLN,1,TAGLN,1.5669,-0.9651,0.8691,0.7063
+E-MTAB-12788_paired,P6,e12_ge6of7_and_refit_adj_gt05,2,GLIS3;TAGLN,1,TAGLN,0.9957,-0.1961,2.1089,0.6177
+E-MTAB-12788_paired,P7,e12_ge6of7_and_refit_adj_gt05,2,GLIS3;TAGLN,1,TAGLN,1.3385,-0.1887,2.1366,0.7736
+E-MTAB-12788_paired,P8,e12_ge6of7_and_refit_adj_gt05,2,GLIS3;TAGLN,1,TAGLN,1.3434,0.0518,1.7312,0.9061
+Oxford_Stricturing,GI7595,ox_2of2_and_gt_infl,1,GLIS3,0,,0.0885,1.058,0.49,-0.3945
+Oxford_Stricturing,GI7595,ox_ge1of2_and_gt_infl,3,GLIS3;TGFBR1;TAGLN,1,TAGLN,0.0885,1.058,0.49,-0.3945
+Oxford_Stricturing,IBD38,ox_2of2_and_gt_infl,0,,0,,-0.0705,-0.304,1.5275,1.3065
+Oxford_Stricturing,IBD38,ox_ge1of2_and_gt_infl,2,GLIS3;TAGLN,1,TAGLN,-0.0705,-0.304,1.5275,1.3065
+Oxford_Stricturing,GI7738,ox_2of2_and_gt_infl,1,TAGLN,1,TAGLN,0.251,0.168,1.3865,2.812
+Oxford_Stricturing,GI7738,ox_ge1of2_and_gt_infl,3,GLIS3;TGFBR1;TAGLN,1,TAGLN,0.251,0.168,1.3865,2.812
+Oxford_Inflammatory,GI6788,ox_2of3_and_gt_infl,2,GLIS3;TAGLN,1,TAGLN,-0.0655,-0.2895,0.514,0.351
+Oxford_Inflammatory,GI7071,ox_2of3_and_gt_infl,2,GLIS3;TAGLN,1,TAGLN,-0.0215,-0.928,1.071,0.8665
+Oxford_Inflammatory,TIP651,ox_2of3_and_gt_infl,2,GLIS3;TAGLN,1,TAGLN,-0.445,-0.1725,0.429,0.6405

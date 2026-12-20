@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+*.tmp
+*NOTE_DRAFT*
+*_DRAFT_EMAIL*

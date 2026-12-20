@@ -1,0 +1,173 @@
+{
+  "total_panel_genes": 296,
+  "complete_gate_coverage_n": 294,
+  "incomplete_gate_coverage_n": 2,
+  "incomplete_genes": {
+    "IL36B": "Kong_scRNA",
+    "PECAM1": "MSCCR_GSE193677"
+  },
+  "tagln_msccr_uc_trajectory": {
+    "unstrat_biopsy": 0.5446,
+    "unstrat_donor": 0.5186,
+    "colon_biopsy": 0.5309,
+    "colon_donor": 0.464,
+    "colon_disjoint": 0.4847,
+    "recsig_biopsy": 0.1806,
+    "recsig_donor": 0.1654,
+    "recsig_disjoint": 0.1884,
+    "region_stratified": 0.2331,
+    "rectum_only": -0.1226,
+    "cd_colon_donor": -0.3471,
+    "cd_ileum_donor": -0.2337
+  },
+  "glis3_msccr_uc_trajectory": {
+    "unstrat_biopsy": 0.5012,
+    "unstrat_donor": 0.4896,
+    "colon_biopsy": 0.3432,
+    "colon_donor": 0.3251,
+    "recsig_donor": 0.3237,
+    "region_stratified": 0.3544,
+    "rectum_only": 0.3959
+  },
+  "msccr_uc_n0_regional_baselines": {
+    "TAGLN": {
+      "Ileum": 5.7713,
+      "Cecum": 5.2311,
+      "RightColon": 5.3665,
+      "Transverse": 5.4887,
+      "LeftColon": 5.2861,
+      "Sigmoid": 5.6556,
+      "Rectum": 6.2718,
+      "UC_Nancy4_Rectum_n6": 6.1493,
+      "UC_Nancy4_Sigmoid_n2": 6.9092
+    },
+    "GLIS3": {
+      "Ileum": 3.2642,
+      "Cecum": 3.6747,
+      "RightColon": 3.7138,
+      "Transverse": 3.6689,
+      "LeftColon": 3.6322,
+      "Sigmoid": 3.6025,
+      "Rectum": 3.7173,
+      "UC_Nancy4_Rectum_n6": 4.1131,
+      "UC_Nancy4_Sigmoid_n2": 3.7942
+    },
+    "POSTN": {
+      "Ileum": 4.6205,
+      "Cecum": 6.7098,
+      "RightColon": 6.3482,
+      "Transverse": 6.2965,
+      "LeftColon": 6.7421,
+      "Sigmoid": 6.5165,
+      "Rectum": 6.5433,
+      "UC_Nancy4_Rectum_n6": 6.8343,
+      "UC_Nancy4_Sigmoid_n2": 8.3002
+    },
+    "TUBB3": {
+      "Ileum": 0.3497,
+      "Cecum": 0.1958,
+      "RightColon": 0.2572,
+      "Transverse": 0.3538,
+      "LeftColon": 0.2998,
+      "Sigmoid": 0.2719,
+      "Rectum": 0.2936,
+      "UC_Nancy4_Rectum_n6": 0.9643,
+      "UC_Nancy4_Sigmoid_n2": 0.4135
+    },
+    "ACTA2": {
+      "Ileum": 5.5381,
+      "Cecum": 5.1896,
+      "RightColon": 5.2101,
+      "Transverse": 5.282,
+      "LeftColon": 5.0639,
+      "Sigmoid": 5.5226,
+      "Rectum": 6.1405,
+      "UC_Nancy4_Rectum_n6": 5.7727,
+      "UC_Nancy4_Sigmoid_n2": 6.4905
+    },
+    "CTHRC1": {
+      "Ileum": 1.6509,
+      "Cecum": 1.4037,
+      "RightColon": 1.5425,
+      "Transverse": 1.7256,
+      "LeftColon": 1.4592,
+      "Sigmoid": 1.2756,
+      "Rectum": 1.4122,
+      "UC_Nancy4_Rectum_n6": 3.8806,
+      "UC_Nancy4_Sigmoid_n2": 2.6919
+    },
+    "FAP": {
+      "Ileum": 1.1474,
+      "Cecum": 0.9333,
+      "RightColon": 0.8737,
+      "Transverse": 1.2424,
+      "LeftColon": 0.9489,
+      "Sigmoid": 0.9408,
+      "Rectum": 1.1813,
+      "UC_Nancy4_Rectum_n6": 4.1876,
+      "UC_Nancy4_Sigmoid_n2": 2.666
+    },
+    "IL11": {
+      "Ileum": 0.192,
+      "Cecum": 0.2926,
+      "RightColon": 0.5575,
+      "Transverse": 0.6419,
+      "LeftColon": 0.2632,
+      "Sigmoid": 0.4173,
+      "Rectum": 0.4326,
+      "UC_Nancy4_Rectum_n6": 3.86,
+      "UC_Nancy4_Sigmoid_n2": 1.6444
+    }
+  },
+  "lodo_pass_rates_from_colon_donor": {
+    "TAGLN_6gate_MSCCR_UC_Colon_N4": "5/8",
+    "TAGLN_6gate_MSCCR_UC_Colon_N4_Disjoint": "5/8",
+    "TAGLN_6gate_MSCCR_UC_Rectum_N4": "6/6",
+    "TAGLN_6gate_Kong_ge4of5": "6/6",
+    "TAGLN_6gate_Kong_5of5": "1/6",
+    "TAGLN_6gate_RLH_2of2": "3/3",
+    "TAGLN_6gate_E12_refit": "8/8",
+    "TAGLN_6gate_OxStric_2of2": "1/3",
+    "TAGLN_6gate_OxStric_ge1of2": "3/3",
+    "TAGLN_6gate_OxInfl_2of3": "3/3",
+    "GLIS3_4gate_MSCCR_UC_Colon_N4": "8/8",
+    "GLIS3_4gate_OxStric_2of2": "1/3",
+    "GLIS3_4gate_OxInfl_2of3": "3/3"
+  },
+  "msccr_uc_colon_n4_lodo_range": {
+    "TAGLN": [
+      0.2214,
+      0.7101
+    ],
+    "GLIS3": [
+      0.0027,
+      0.4777
+    ],
+    "POSTN": [
+      0.4533,
+      0.893
+    ],
+    "TUBB3": [
+      0.4083,
+      0.6174
+    ]
+  },
+  "e12_adj_infl_lodo_range": {
+    "TAGLN": [
+      0.9957,
+      1.583
+    ],
+    "GLIS3": [
+      -0.9651,
+      0.111
+    ],
+    "POSTN": [
+      0.8691,
+      3.3486
+    ],
+    "TUBB3": [
+      0.6177,
+      0.9061
+    ]
+  }
+}
